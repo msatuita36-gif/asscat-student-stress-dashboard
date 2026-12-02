@@ -1,0 +1,101 @@
+﻿Respondent_ID,Course&Year,How many hours do you usually spend studying each day?,How often do you receive assignments from your instructors?,How many projects do you usually handle at the same time?,How often do you have quizzes or examinations?,How often do you experience multiple academic deadlines in the same week?,How often do you feel pressured because of your academic requirements?,"How often do you feel overwhelmed by assignments, projects, and examinations?",How often does your academic workload make it difficult to manage your time?,How often do you feel stressed when several school requirements are due at the same time?,How would you describe your current stress level due to academic workload?,How often do you experience stress because of your academic responsibilities?,Do you think your academic workload affects your stress level?,How well can you manage your academic workload?
+R001,BSIS -4A,Less than 1 hour,Sometimes,2 projects,Often,Always,Sometimes,Sometimes,Sometimes,Sometimes,Moderate,Sometimes,Sometimes,Very Well
+R002,BSIS 3A,1–2 hours,Always,3 projects,Sometimes,Sometimes,Sometimes,Always,Sometimes,Often,High,Sometimes,Yes,Fair;Poor
+R003,BSIS -4A,3–4 hours,Always,4 or more projects,Often,Often,Often,Sometimes,Sometimes,Often,Moderate,Always,Yes,Well
+R004,BSIS 3A,Less than 1 hour,Often,1 project,Sometimes,Always,Always,Always,Often,Always,High,Always,Yes,Fair
+R005,BTLED HE_FIRST YEAR,1–2 hours,Often;Very Often,1 project;2 projects,Often,Sometimes,Always,Sometimes,Often,Always,Moderate,Often,Yes,Well;Fair
+R006,BTLED HE & 1ST YEAR,Less than 1 hour,Sometimes,3 projects,Sometimes,Sometimes,Always,Always,Always,Always,Moderate,Sometimes,Sometimes,Well
+R007,2ND YEAR,Less than 1 hour,Very Often,4 or more projects,Often,Sometimes,Often,Often,Often,Often,Moderate,Sometimes,Yes,Well
+R008,BITWARP&3YEAR,Less than 1 hour,Sometimes,3 projects,Often,Sometimes,Always,Sometimes,Always,Sometimes,Moderate,Sometimes,Yes,Fair
+R009,BITWARP&3YEAR,1–2 hours,Sometimes,2 projects,Sometimes,Always,Often,Sometimes,Sometimes,Always,Moderate,Often,Yes,Well
+R010,BSIS 3B,1–2 hours,Often,2 projects,Sometimes,Always,Sometimes,Sometimes,Often,Sometimes,High,Sometimes,Yes,Well
+R011,BSIS 3A,1–2 hours,Often,3 projects,Often,Always,Sometimes,Often,Sometimes,Sometimes,High,Always,No,Well
+R012,BSIS 3B,Less than 1 hour,Often,3 projects,Always,Always,Sometimes,Always,Sometimes,Often,Moderate,Sometimes,No,Poor
+R013,BS HORTI 2A,1–2 hours,Sometimes,3 projects,Often,Sometimes,Always,Often,Sometimes,Always,High,Sometimes,Yes,Well
+R014,BS HORT 2A,1–2 hours,Often,3 projects,Often,Often,Sometimes,Sometimes,Always,Always,High,Never,Yes,Fair
+R015,BS HORT 2B,3–4 hours,Always,3 projects,Sometimes,Sometimes,Always,Sometimes,Sometimes,Always,High,Sometimes,Yes,Well
+R016,BS HORT- 2A,3–4 hours,Often,2 projects,Often,Sometimes,Sometimes,Always,Sometimes,Always,Moderate,Sometimes,No,Fair
+R017,BS HORTI 2A,1–2 hours,Sometimes,3 projects,Often,Sometimes,Often,Always,Always,Always,High,Sometimes,Yes,Well
+R018,BS HORTI 2A,3–4 hours,Often,3 projects,Often,Always,Sometimes,Sometimes,Always,Sometimes,Low,Often,Yes,Poor
+R019,BS HORTI 2A,3–4 hours,Often,2 projects,Often,Rarely,Sometimes,Sometimes,Often,Often,Moderate,Often,Sometimes,Fair
+R020,BS HORT 2A,1–2 hours,Often,1 project,Often,Always,Rarely,Often,Rarely,Sometimes,Moderate,Sometimes,Sometimes,Well
+R021,BS HORTI 2A,1–2 hours,Very Often,2 projects,Sometimes,Always,Always,Sometimes,Sometimes,Sometimes,Low,Rarely,No,Fair
+R022,BS HORTI 2A,1–2 hours,Sometimes,1 project,Sometimes,Sometimes,Sometimes,Sometimes,Always,Sometimes,Moderate,Sometimes,Yes,Well
+R023,DIFT 2A,1–2 hours,Sometimes,1 project,Often,Rarely,Sometimes,Sometimes,Sometimes,Rarely,High,Sometimes,No,Well
+R024,DIFT 2A,Less than 1 hour,Often,3 projects,Often,Always,Sometimes,Often,Always,Sometimes,High,Sometimes,No,Poor
+R025,BSIT 3A,Less than 1 hour,Sometimes,1 project,Sometimes,Sometimes,Often,Sometimes,Sometimes,Never,Moderate,Sometimes,Sometimes,Well
+R026,DIFT 2A,Less than 1 hour,Sometimes,1 project,Often,Often,Sometimes,Always,Sometimes,Sometimes,High,Always,Yes,Well
+R027,2A,1–2 hours,Often,2 projects,Often,Sometimes,Often,Often,Often,Often,High,Often,Yes,Well
+R028,3A,1–2 hours,Often,3 projects,Often,Often,Often,Often,Often,Often,Moderate,Often,Yes,Fair
+R029,DIFT2A,3–4 hours,Often,2 projects,Very Often,Sometimes,Sometimes,Always,Sometimes,Always,High,Sometimes,Yes,Fair
+R030,DIFT 2A,1–2 hours,Sometimes,3 projects,Sometimes,Sometimes,Always,Always,Sometimes,Always,High,Sometimes,Yes,Fair
+R031,DIFT 2A,1–2 hours,Sometimes,2 projects,Always,Rarely,Sometimes,Sometimes,Sometimes,Often,Moderate,Sometimes,Sometimes,Well
+R032,DIFT2A,Less than 1 hour,Always,2 projects,Sometimes,Always,Sometimes,Always,Sometimes,Rarely,Moderate,Rarely,No,Fair
+R033,DIFT 2A,3–4 hours,Often,1 project,Sometimes,Always,Sometimes,Sometimes,Always,Often,Moderate,Sometimes,Sometimes,Fair
+R034,DIFT 2A,1–2 hours,Often,2 projects,Often,Rarely,Sometimes,Always,Always,Sometimes,High,Sometimes,Yes,Fair
+R035,DIFT 2A,1–2 hours,Always,2 projects,Rarely,Often,Always,Sometimes,Always,Sometimes,High,Sometimes,Yes,Well
+R036,DIFT 2B,1–2 hours,Often,1 project,Sometimes,Sometimes,Sometimes,Always,Often,Often,Moderate,Often,Yes,Fair
+R037,DIFT 2B,1–2 hours,Often,2 projects,Very Often,Often,Always,Often,Often,Rarely,Moderate,Often,Sometimes,Fair
+R038,DIFT 2B,1–2 hours,Sometimes,1 project,Often,Always,Sometimes,Always,Sometimes,Rarely,Moderate,Rarely,Yes,Fair
+R039,DIFT 2B,1–2 hours,Rarely,3 projects,Often,Often,Always,Always,Never,Rarely,Low,Always,Yes,Poor
+R040,DIFT 2A,1–2 hours,Sometimes,3 projects,Often,Rarely,Sometimes,Always,Always,Always,Moderate,Often,Sometimes,Fair
+R041,DIFT 2A,1–2 hours,Often,2 projects,Often,Sometimes,Rarely,Often,Always,Always,Low,Sometimes,Yes,Fair
+R042,DIFT 2B,1–2 hours,Sometimes,3 projects,Sometimes,Rarely,Often,Rarely,Rarely,Often,Moderate,Sometimes,Yes,Well
+R043,DIFT 2A,Less than 1 hour,Sometimes,3 projects,Often,Often,Always,Sometimes,Rarely,Sometimes,Moderate,Sometimes,No,Fair
+R044,DIFT 2B,1–2 hours,Sometimes,2 projects,Sometimes,Rarely,Often,Always,Rarely,Sometimes,High,Often,No,Fair
+R045,DIFT 2A,3–4 hours,Sometimes,2 projects,Sometimes,Sometimes,Sometimes,Sometimes,Always,Always,High,Sometimes,Yes,Poor
+R046,DIFT 2A,Less than 1 hour,Rarely,2 projects,Often,Often,Sometimes,Sometimes,Always,Always,High,Often,Sometimes,Fair
+R047,BSIS 3A,Less than 1 hour,Sometimes,3 projects,Often,Sometimes,Often,Always,Often,Always,High,Always,Sometimes,Well
+R048,BSIS 3A,1–2 hours,Sometimes,2 projects,Often,Sometimes,Often,Sometimes,Often,Often,High,Often,No,Fair
+R049,BSIS 3A,1–2 hours,Rarely,2 projects,Sometimes,Often,Often,Often,Sometimes,Rarely,Moderate,Often,Sometimes,Fair
+R050,BSIS 3A,Less than 1 hour,Sometimes,2 projects,Often,Rarely,Often,Sometimes,Sometimes,Sometimes,High,Often,No,Well
+R051,BSIS 3A,Less than 1 hour,Often,3 projects,Sometimes,Rarely,Often,Always,Always,Sometimes,High,Often,Sometimes,Fair
+R052,BS HORT 3B,1–2 hours,Often,3 projects,Very Often,Sometimes,Sometimes,Sometimes,Sometimes,Always,High,Rarely,Yes,Fair
+R053,BS HORTI 2A,1–2 hours,Often,3 projects,Very Often,Often,Always,Always,Always,Often,Moderate,Sometimes,Sometimes,Fair
+R054,BSIS 3A,1–2 hours,Often,2 projects,Often,Sometimes,Rarely,Sometimes,Sometimes,Always,High,Sometimes,Sometimes,Fair
+R055,BSIS 3A,1–2 hours,Sometimes,3 projects,Very Often,Sometimes,Sometimes,Always,Always,Sometimes,High,Sometimes,Yes,Fair
+R056,BSIS 3A,Less than 1 hour,Sometimes,2 projects,Often,Often,Always,Always,Sometimes,Sometimes,High,Rarely,No,Well
+R057,BSIS 3A,Less than 1 hour,Often,2 projects,Often,Sometimes,Often,Sometimes,Sometimes,Always,High,Rarely,Yes,Fair
+R058,BSIS 3A,1–2 hours,Often,3 projects,Sometimes,Often,Always,Always,Often,Sometimes,High,Often,Sometimes,Fair
+R059,BSIS 3A,1–2 hours,Very Often,3 projects,Very Often,Sometimes,Often,Often,Always,Often,High,Sometimes,No,Well
+R060,BSIS 3A,Less than 1 hour,Often,2 projects,Often,Sometimes,Sometimes,Always,Often,Sometimes,High,Sometimes,No,Well
+R061,BSIS 3A,3–4 hours,Often,3 projects,Often,Sometimes,Sometimes,Always,Sometimes,Sometimes,High,Sometimes,No,Well
+R062,BSIS 3B,1–2 hours,Sometimes,2 projects,Often,Sometimes,Always,Sometimes,Sometimes,Sometimes,High,Sometimes,Sometimes,Well
+R063,BSIS 3A,1–2 hours,Sometimes,1 project,Very Often,Often,Rarely,Sometimes,Sometimes,Rarely,Moderate,Sometimes,Sometimes,Fair
+R064,BSIS 3A,1–2 hours,Sometimes,3 projects,Often,Rarely,Rarely,Sometimes,Sometimes,Always,High,Always,No,Well
+R065,BSIS 3A,Less than 1 hour,Often,2 projects,Sometimes,Always,Always,Always,Often,Often,High,Sometimes,Yes,Fair
+R066,BSIS 3A,1–2 hours,Sometimes,2 projects,Very Often,Sometimes,Often,Always,Always,Always,High,Sometimes,No,Fair
+R067,BSIS 3A,1–2 hours,Always,2 projects,Often,Sometimes,Sometimes,Sometimes,Always,Always,High,Rarely,No,Fair
+R068,BSIS 3A,1–2 hours,Often,3 projects,Sometimes,Sometimes,Sometimes,Sometimes,Often,Always,Moderate,Always,Sometimes,Well
+R069,BSIS 3A,Less than 1 hour,Sometimes,1 project,Often,Sometimes,Sometimes,Often,Always,Always,Moderate,Sometimes,No,Poor
+R070,BSIS 3A,1–2 hours,Often,4 or more projects,Often,Sometimes,Often,Sometimes,Sometimes,Rarely,High,Always,Sometimes,Well;Very poor
+R071,BSIS 3A,3–4 hours,Very Often,3 projects,Sometimes,Sometimes,Always,Rarely,Sometimes,Rarely,High,Often,No,Poor
+R072,BSIS 3A,1–2 hours,Sometimes,2 projects,Often,Sometimes,Sometimes,Sometimes,Always,Always,Moderate,Sometimes,No,Well
+R073,BSIS 3A,1–2 hours,Often,3 projects,Often,Always,Sometimes,Rarely,Often,Often,Moderate,Often,Sometimes,Fair
+R074,BSIS 3A,1–2 hours,Sometimes,3 projects,Sometimes,Sometimes,Sometimes,Always,Sometimes,Sometimes,Moderate,Sometimes,Sometimes,Well
+R075,BSIS 3A,3–4 hours,Sometimes,2 projects,Very Often,Always,Always,Often,Always,Rarely,High,Often,Sometimes,Poor
+R076,BSIS 3A,Less than 1 hour,Often,2 projects,Often,Sometimes,Often,Always,Always,Often,Moderate,Often,No,Well
+R077,BSIS 3A,1–2 hours,Sometimes,1 project,Rarely,Never,Never,Sometimes,Rarely,Never,High,Never,Yes,Very Well
+R078,BSIS 3A,1–2 hours,Often,2 projects,Sometimes,Often,Sometimes,Sometimes,Often,Often,High,Always,Sometimes,Well
+R079,BSIS 3A,Less than 1 hour,Sometimes,2 projects,Sometimes,Rarely,Sometimes,Sometimes,Sometimes,Often,Moderate,Sometimes,Sometimes,Well
+R080,BSIS,1–2 hours,Very Often,2 projects,Sometimes,Never,Never,Sometimes,Often,Sometimes,Moderate,Never,Yes,Very Well
+R081,BS ANSI 3B,Less than 1 hour,Sometimes,2 projects,Sometimes,Sometimes,Sometimes,Always,Always,Always,Moderate,Sometimes,Sometimes,Well
+R082,BSIS 3A,Less than 1 hour,Sometimes,2 projects,Sometimes,Sometimes,Rarely,Often,Sometimes,Sometimes,High,Sometimes,Yes,Very Well
+R083,BSED SCIENCE 2A,1–2 hours,Sometimes,3 projects,Often,Often,Often,Sometimes,Sometimes,Sometimes,Moderate,Often,No,Fair
+R084,BSIS 3A,Less than 1 hour,Rarely,2 projects,Always,Always,Sometimes,Rarely,Often,Never,High,Never,Yes,Very Well
+R085,BSIS 3C,Less than 1 hour,Rarely,2 projects,Very Often,Rarely,Rarely,Sometimes,Rarely,Sometimes,Moderate,Sometimes,Yes,Well
+R086,BSIS 3A,1–2 hours,Often,1 project,Sometimes,Sometimes,Rarely,Never,Never,Sometimes,High,Sometimes,Yes,Very Well
+R087,BSIS 3A,Less than 1 hour,Sometimes,2 projects,Sometimes,Sometimes,Rarely,Sometimes,Rarely,Sometimes,Moderate,Sometimes,No,Fair
+R088,BSIS 3A,Less than 1 hour,Sometimes,2 projects,Often,Often,Always,Sometimes,Sometimes,Sometimes,High,Often,Yes,Well
+R089,BSIS 3A,Less than 1 hour,Sometimes,1 project,Sometimes,Sometimes,Rarely,Often,Always,Sometimes,High,Often,Yes,Well
+R090,BSIS 3B,1–2 hours,Sometimes,3 projects,Often,Rarely,Rarely,Sometimes,Rarely,Sometimes,High,Sometimes,No,Well
+R091,BSIS 3A,Less than 1 hour,Sometimes,2 projects,Sometimes,Rarely,Often,Sometimes,Sometimes,Rarely,High,Sometimes,Yes,Very Well
+R092,BS ENVIRONMENTAL SCIENCE 1A,Less than 1 hour,Sometimes,3 projects,Sometimes,Rarely,Often,Sometimes,Sometimes,Often,High,Always,Yes,Well
+R093,BS HORTI 2A,3–4 hours,Often,2 projects,Sometimes,Sometimes,Always,Always,Sometimes,Often,High,Rarely,No,Fair
+R094,BSIS 3A,1–2 hours,Sometimes,3 projects,Sometimes,Rarely,Sometimes,Often,Sometimes,Sometimes,High,Sometimes,Yes,Well
+R095,BSIS 3A,1–2 hours,Always,2 projects,Always,Often,Sometimes,Sometimes,Always,Sometimes,High,Sometimes,Yes,Very poor
+R096,BSIS 3A,Less than 1 hour,Sometimes,1 project,Sometimes,Sometimes,Always,Always,Sometimes,Rarely,Moderate,Sometimes,Yes,Very Well
+R097,BS ANSI 3B,1–2 hours,Often,2 projects,Sometimes,Sometimes,Sometimes,Rarely,Sometimes,Sometimes,High,Sometimes,Yes,Fair
+R098,BSIS 3A,1–2 hours,Always,2 projects,Always,Sometimes,Always,Always,Sometimes,Rarely,High,Always,Yes,Very poor
+R099,BEED,1–2 hours,Always,2 projects,Always,Never,Sometimes,Sometimes,Always,Sometimes,High,Sometimes,Yes,Very Well
+R100,BIT,1–2 hours,Always,2 projects,Sometimes,Always,Sometimes,Often,Always,Always,Moderate,Always,Yes,Very Well
